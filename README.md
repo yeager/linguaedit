@@ -6,7 +6,7 @@
 ![Python](https://img.shields.io/badge/python-3.10+-green)
 ![Qt](https://img.shields.io/badge/Qt-6-green)
 ![Platforms](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey)
-[![Translate on Transifex](https://img.shields.io/badge/translate-Transifex-blue)](https://app.transifex.com/danielnylander/linguaedit/)
+[![Translate on Transifex](https://img.shields.io/badge/translate-Transifex-blue)](https://www.danielnylander.se/translations)
 
 LinguaEdit is a desktop editor for software localization files and subtitles. It runs on Linux, macOS, and Windows and is built with Python, PySide6, and Qt 6.
 
@@ -110,7 +110,7 @@ TMX is supported for translation-memory import and export. It is not an editable
 
 ## Translations
 
-The project has 18 language catalogs with 1,612 messages. Catalog updates sync daily from [Transifex](https://app.transifex.com/danielnylander/linguaedit/) through GitHub Actions. Release builds include catalogs that are more than 20% translated.
+The project has 18 language catalogs with 1,612 messages. Catalog updates sync daily from [Transifex](https://www.danielnylander.se/translations) through GitHub Actions. Release builds include catalogs that are more than 20% translated.
 
 To contribute a translation, join the project on Transifex.
 
