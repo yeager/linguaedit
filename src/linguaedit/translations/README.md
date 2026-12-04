@@ -1,6 +1,6 @@
 # Translations
 
-LinguaEdit uses Qt's translation system (`.ts` files) and [Transifex](https://app.transifex.com/danielnylander/linguaedit/) for community translations.
+LinguaEdit uses Qt's translation system (`.ts` files) and [Transifex](https://www.danielnylander.se/translations) for community translations.
 
 ## Current Status
 
@@ -19,7 +19,7 @@ contributions welcome!
 
 The easiest way to contribute translations:
 
-1. Go to [app.transifex.com/danielnylander/linguaedit](https://app.transifex.com/danielnylander/linguaedit/)
+1. Go to [app.transifex.com/danielnylander/linguaedit](https://www.danielnylander.se/translations)
 2. Sign up / log in and request to join your language
 3. Translate strings in the web editor — no tools needed
 4. Translations are synced to this repo daily via GitHub Actions
